@@ -35,7 +35,9 @@ _eight posts published (five Chinese, three English)._
 
 ## About
 
-Here I write about books, music, and films—whenever I have something to say about them.
+This is the arts criticism volume of *Frostseclusion’s Collected Essays*: reviews and close readings of books, music, films, and other works.
+
+The posts are Markdown files in [`posts/`](posts/), one per article. The contents above lists them by year; click any title to read it. Chinese and English versions are listed separately, and each post keeps a permanent URL even if its title or text is revised.
 
 ## License
 
