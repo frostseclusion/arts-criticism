@@ -43,7 +43,7 @@ The posts are Markdown files in [`posts/`](posts/), one per article. The content
 
 Articles are licensed under [CC BY-NC-ND 4.0](LICENSE).
 
-If you have a use in mind that isn’t covered by the CC license, please start a discussion under the “授权咨询 / Licensing” category in [Discussions](https://github.com/frostseclusion/arts-criticism/discussions) and explain what you have in mind.
+If you have a use in mind that isn’t covered by the CC license (for example, commercial use, translation, or adaptation), please email [licensing-frostseclusion.divisive471@slmails.com](mailto:licensing-frostseclusion.divisive471@slmails.com) with the article title and intended use. This address is used solely for licensing inquiries. You are also welcome to start a public discussion under the “授权咨询 / Licensing” category in [Discussions](https://github.com/frostseclusion/arts-criticism/discussions).
 
 **You are free to:**
 
@@ -68,4 +68,4 @@ The two small scripts under `scripts/` are not covered by this license; they are
 
 ## Discussion
 
-Errata, comments, requests, and licensing inquiries all live in [Discussions](https://github.com/frostseclusion/arts-criticism/discussions).
+Errata, comments, requests, and public licensing discussions all live in [Discussions](https://github.com/frostseclusion/arts-criticism/discussions). For private licensing inquiries, please email [licensing-frostseclusion.divisive471@slmails.com](mailto:licensing-frostseclusion.divisive471@slmails.com).
